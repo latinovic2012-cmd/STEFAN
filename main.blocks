@@ -1,0 +1,1 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="(4oC!mtJsiShs^{+B*r?" x="0" y="0"><statement name="HANDLER"><block type="device_print_message" id="mqn~IjMf{=mI_x^T:*Aj"><value name="text"><shadow type="text" id="k%cRdK(t}ic-QxsJKi%D"><field name="TEXT">STEFAN</field></shadow></value></block></statement></block></xml>
